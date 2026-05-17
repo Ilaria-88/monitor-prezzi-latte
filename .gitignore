@@ -1,0 +1,43 @@
+# Ambiente virtuale Python
+venv/
+.venv/
+env/
+
+# Bytecode e cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribuzione / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Test e strumenti
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDE e editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Variabili d'ambiente e segreti locali
+.env
+.env.*
+*.local
+
+# Log e file temporanei
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Playwright (browser scaricati localmente)
+playwright/.cache/

@@ -1,0 +1,19 @@
+# Monitor prezzi latte — dipendenze Python
+# Installazione: pip install -r requirements.txt
+# Playwright (browser): playwright install chromium
+
+# Scraping e parsing HTML (main.py)
+requests>=2.28.0,<3
+beautifulsoup4>=4.12.0,<5
+
+# Database MySQL
+mysql-connector-python>=8.0.0,<10
+
+# Notifiche desktop Windows
+win10toast>=0.9
+
+# Automazione browser (pagine con redirect/JavaScript)
+playwright>=1.40.0
+
+# Compatibilità win10toast (pkg_resources su Python 3.12+)
+setuptools>=65.0.0,<81
